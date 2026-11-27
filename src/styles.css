@@ -1,0 +1,35 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  background: #fdf6ec;
+  color: #3b2a1a;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px;
+  background: #8b3a1e;
+}
+
+nav button {
+  background: none;
+  border: 2px solid #fdf6ec;
+  color: #fdf6ec;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background: #fdf6ec;
+  color: #8b3a1e;
+}
+
+#content {
+  max-width: 700px;
+  margin: 40px auto;
+  text-align: center;
+}
